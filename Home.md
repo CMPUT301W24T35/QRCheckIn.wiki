@@ -7,6 +7,15 @@ Welcome to the QRCheckIn wiki!
 
 
 #### Members:
+|CCID|Github Username|
+|-----|-----|
+|      |         |
+|      |         |
+|binhua1|vinL1234|
+|      |         |
+|      |         |
+|      |         |
+
 
 
 #### Meetings:
