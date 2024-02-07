@@ -1,4 +1,4 @@
-This page store the information about user stories, risk levels and story points.
+This page stores the information about user stories, risk levels and story points.
 
 
 Risk level is from low to high and story points is from a scale 1 to 5. We will keep updating this page as we are working on the project.
