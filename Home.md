@@ -20,7 +20,7 @@ Welcome to the QRCheckIn wiki!
 * part1:
 
 
-* part2:
+* part2:[Product Backlog -table](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Product-Backlog)
          
 
 
