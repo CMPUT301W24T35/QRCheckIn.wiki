@@ -6,7 +6,7 @@ Welcome to the QRCheckIn wiki!
 
 
 
-#### Members:
+##  Members:
 |CCID|Github Username|
 |-----|-----|
 |      |         |
@@ -18,7 +18,7 @@ Welcome to the QRCheckIn wiki!
 
 
 
-#### Meetings:
+## Meetings:
 
 
 
