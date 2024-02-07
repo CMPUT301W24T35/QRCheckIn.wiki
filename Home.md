@@ -9,3 +9,19 @@ Welcome to the QRCheckIn wiki!
 #### Members:
 
 
+#### Meetings:
+
+
+
+#### Project Milestones:
+
+
+
+* part1:
+
+
+* part2:
+         
+
+
+
