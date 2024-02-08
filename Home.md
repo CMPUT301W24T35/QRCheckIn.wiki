@@ -22,7 +22,7 @@ Welcome to the QRCheckIn wiki!
 
 
 
-#### Project Milestones:
+## Project Milestones:
 
 
 
