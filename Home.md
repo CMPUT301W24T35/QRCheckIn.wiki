@@ -19,8 +19,10 @@ Welcome to the QRCheckIn wiki!
 
 
 ## Meetings:
+### Meetings with Neel
 * [Meeting 1](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Meeting-1)
 
+### Team Meetings
 
 ## Project Milestones:
 
