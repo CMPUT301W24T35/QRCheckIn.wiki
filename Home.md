@@ -19,7 +19,7 @@ Welcome to the QRCheckIn wiki!
 
 
 ## Meetings:
-
+[Meeting 1](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Meeting-1)
 
 
 ## Project Milestones:
