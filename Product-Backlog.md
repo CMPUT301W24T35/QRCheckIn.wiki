@@ -21,7 +21,7 @@ Risk level is from low to high and story points is from a scale 1 to 5. We will 
 |US 02.02.03|As an attendee, I want to update information such as name, homepage, and contact information on my profile.|low|1|
 |US 02.03.01|As an attendee, I want to receive push notifications with important updates from the event organizers.|medium|4|
 |US 02.04.01|As an attendee, I want to view event details and announcements within the app.|low|2|
-|US 02.05.01|As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.|medium|4|
+|US 02.05.01|As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.|low|3|
 |US 02.06.01|As an attendee, I do not want to login to the app. No username, no password.|low|2|
 |US 03.02.01|As a user, I want the option to enable or disable geolocation tracking for event verification.|low|4|
 |US 04.01.01|As an administrator, I want to be able to remove events.|high|1|
