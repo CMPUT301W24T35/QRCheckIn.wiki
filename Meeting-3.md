@@ -27,6 +27,6 @@
 - Completed CRC cards
 - Started wireframe diagram (to be continued Tues)
 
-## Next Steps
+## Next Steps / Tasks Assigned
 - Meet on Tuesday to continue wireframing
 - Asked Neel for clarification on CRC cards - how detailed do we go?
