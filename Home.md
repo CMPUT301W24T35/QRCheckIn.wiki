@@ -9,12 +9,12 @@ Welcome to the QRCheckIn wiki!
 ##  Members:
 |CCID|Github Username|
 |-----|-----|
-|      |         |
-|      |         |
+|adas5|Armaan4270|
+|aabbas|ayan72|
 |binhua1|vinL1234|
 |tjin2|Ann0503|
-|      |         |
-|      |         |
+|sshelley|stuart-js|
+|humblede|Humbledeep|
 
 
 
