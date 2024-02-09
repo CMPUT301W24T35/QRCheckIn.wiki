@@ -25,6 +25,7 @@ Welcome to the QRCheckIn wiki!
 ### Team Meetings
 
 ## Project Milestones:
+* [Meeting 3](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Meeting-3)
 
 
 
