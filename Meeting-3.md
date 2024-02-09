@@ -14,6 +14,8 @@
 
 ## Initial Discussion
 - Reported back on story points we researched (no changes made)
+- Vincent uploaded Product Backlog to table on wiki page
+- Stuart created Product Backlog on Project page
 - Reported back on questions in forum:
     - Geolocation is optional for user, we still need to implement
     - Multiple Checkins to Event: _Yes an attendee could go outside and come back in, but we have to validate their attendance, so I want to know how many times they did this_.
