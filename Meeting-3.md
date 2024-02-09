@@ -13,7 +13,8 @@
 
 
 ## Initial Discussion
-- Reported back on story points we researched (no changes made)
+- Humbledeep, Armaan and Ayan reported back on story points we researched (no changes made)
+- Ann formatted wiki page
 - Vincent uploaded Product Backlog to table on wiki page
 - Stuart created Product Backlog on Project page
 - Reported back on questions in forum:
