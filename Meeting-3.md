@@ -1,3 +1,6 @@
+Date: Friday 9th Feb
+Time: 2 - 4pm
+
 ## Attendees
 - [x] Armaan
 - [x] Ayan
