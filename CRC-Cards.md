@@ -1,0 +1,110 @@
+# Event
+
+### EventActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Keeps Event name|Admin|
+|Keeps Event QR code|QRCodeGenerator|
+|Keeps event promo QR code|Organizer|
+|Keeps organizer name|EventDBCollection|
+|Keeps event poster image|Attendees|
+|Keeps number of attendees|
+|Keeps list of attendees|
+
+### EventDBCollection
+|Responsibilities|Collaborators|
+|-----|-----|
+|Connects to the Firebase| DBConnector|
+|Adds event details to the Firebase|Event|
+|Gets event details from the Firebase|Admin|
+|Edit/Delete event details from the Firebase|Organizer|
+
+
+
+# ATTENDEE
+### Attendees
+|Responsibilities|Collaborators|
+|-----|-----|
+|Scan QR code to get into event|Event|
+|Upload profile photo|EventDBCollection|
+|Keeps profile details(name,etc)|Organizer|
+|Receive notification| |
+
+
+### AttendeeDBCollection
+|Responsibilities|Collaborators|
+|-----|-----|
+|Connects to the Firebase|DBConnector|
+|Adds attendee details to the Firebase|Attendee|
+|Gets attendee details from the Firebase|Admin|
+|Edit/Delete attendee details from Firebase|Organizer|
+
+
+
+# ORGANIZERS
+### ORGANIZERS
+|Responsibilities|Collaborators|
+|-----|-----|
+|Organizer details (username, password)|Event
+|Create and manage events|QRCodeGenerator
+|Generate QR code for the events|AttendeeDBCollection
+|View the list of the attendees|Attendee
+|Send notifications to the attendees|
+|Upload event poster|
+|Share QR code image to other applications|
+
+
+### OrganiserDBCollection
+|Responsibilities|Collaborators|
+|-----|-----|
+|Connects to the Firebase|DBConnector
+|Adds organizer details to the Firebase|Attendee
+|Gets organizer details from the Firebase|Admin
+|Edit/Delete organizer details from Firebase|Organizer
+
+
+# ADMIN
+### Admin
+|Responsibilities|Collaborators|
+|-----|-----|
+|Can delete events|Event
+|Can delete profiles (attendees, organizers)|Organizers
+|Can delete images|Attendees
+|Can browse events|
+|Can browse profiles|
+|Can browse images|
+
+# Functionalities
+### QRCodeGenerator
+|Responsibilities|Collaborators|
+|-----|-----|
+|Create the QR codes|Event
+|Link to the events|Organizer
+|Make digital device readable|
+
+### ImageController
+|Responsibilities|Collaborators|
+|-----|-----|
+|Store images |Fire-store database
+|Upload images|Camera
+|Delete images
+|Modify images
+|Access phone camera
+|Access phone photos
+
+### Geolocation
+|Responsibilities|Collaborators|
+|-----|-----|
+|Knows attendee location|Attendees|
+|Shows map|Organizers |
+|Allows enabling or disabling|Admin|
+|Knows event’s QR Code and location|
+
+### DBConnector
+|Responsibilities|Collaborators|
+|-----|-----|
+|Connects to fire-store database|Fire-store database|
+
+
+
+
