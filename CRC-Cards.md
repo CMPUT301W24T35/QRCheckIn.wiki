@@ -8,8 +8,8 @@
 |Keeps event promo QR code|Organizer|
 |Keeps organizer name|EventDBCollection|
 |Keeps event poster image|Attendees|
-|Keeps number of attendees|
-|Keeps list of attendees|
+|Keeps number of attendees|| - |
+|Keeps list of attendees|| - |
 
 ### EventDBCollection
 |Responsibilities|Collaborators|
