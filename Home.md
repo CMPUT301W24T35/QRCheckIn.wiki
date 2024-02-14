@@ -35,7 +35,7 @@ Welcome to the QRCheckIn App wiki!
 
 
 * Part2:
-    * [Product Backlog -table](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Product-Backlog)
+    * [Product Backlog - Table](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Product-Backlog)
     * [CRC Cards](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/CRC-Cards)
          
 
