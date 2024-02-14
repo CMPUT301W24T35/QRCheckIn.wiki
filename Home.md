@@ -1,7 +1,7 @@
 Welcome to the QRCheckIn App wiki!
 
 
-[Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
+* [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
 
 
 
