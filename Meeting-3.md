@@ -1,6 +1,6 @@
 **Date:** Friday 9th Feb
 
-**Time:** 2 - 4pm
+**Time:** 2pm - 4pm
 
 ## Attendees
 - [x] Armaan
