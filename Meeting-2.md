@@ -1,6 +1,6 @@
 **Date:** Tues 6th Feb
 
-**Time:** 3:30 - 5pm
+**Time:** 3:30 - 5pm & 5pm to 7pm
 
 ## Attendees
 - [x] Armaan
