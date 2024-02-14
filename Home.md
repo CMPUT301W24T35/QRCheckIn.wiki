@@ -1,4 +1,4 @@
-Welcome to the QRCheckIn wiki!
+Welcome to the QRCheckIn App wiki!
 
 
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
@@ -30,7 +30,7 @@ Welcome to the QRCheckIn wiki!
 
 
 
-* Part1:
+* Part1: Team formation.
 
 
 * Part2:
