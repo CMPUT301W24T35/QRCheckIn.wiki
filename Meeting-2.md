@@ -9,12 +9,12 @@
 - [x] Ann
 - [x] Stuart
 - [x] Humbledeep
+- [x] Neel
 ***
 
 
 ## Initial Discussion
-
-
+- Progress evaluation on Part-2
 
 ## Main Discussion / Tasks Completed
 - Work on product backlog 
