@@ -33,7 +33,8 @@ Welcome to the QRCheckIn App wiki!
 
 
 
-* Part1: * [Team formation](https://github.com/CMPUT301W24T35/QRCheckIn/wiki#members)
+* Part1: 
+    * [Team formation](https://github.com/CMPUT301W24T35/QRCheckIn/wiki#members)
 
 
 * Part2:
