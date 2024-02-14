@@ -23,7 +23,7 @@
 - Armaan & Vincent - finish linking flows
 - Stuart - Figma: rename elements
 - Ann - Figma: rename "admin" elements
-- Humbledeep - adding notes / clarifications to Figma
+- Humbledeep - adding notes / clarifications to Figma wireframing
 
 
 ## For Next Meeting
