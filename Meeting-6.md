@@ -14,18 +14,21 @@
 
 
 ## Initial Discussion
-- Reviewed clarifications related to login page - not needed
+- Went over the project-2 submission requirements
 
 ## Main Discussion / Tasks Completed
-- Started wireframe diagraming on Figma
+- Reviewed clarifications related to admin login - no login required
+      1. We can a firebase table for defined admins
+      2. App checks if the device is admin
+      3. Want to become an admin? Contact support (us)
 
 ## Next Steps / Tasks Assigned
-- Continue wireframing on Figma
-- Armaan & Vincent - finish linking flows
-- Stuart - Figma: rename elements
-- Ann - Figma: rename "admin" elements
-- Humbledeep - adding notes / clarifications to Figma wireframing
+- Finish the UI model of the app.
+- Armaan & Vincent - Finish the storyboard.
+- Stuart & Ayan - Change the UI color scheme (make it attractive)
+- Humbledeep & Ann - Finish UI mockup.
 
+- Update the wiki
 
 ## For Next Meeting
-- Note which stories will be released for the half-way checkpoint.
+- Assign each member with the stories to complete for half-way checkpoint.
