@@ -9,7 +9,7 @@
 - [x] Armaan
 - [x] Ayan
 - [x] Vincent
-- [] Ann - Dr's appointment 
+- [ ] Ann - Dr's appointment 
 - [x] Stuart
 - [x] Humbledeep
 ***
