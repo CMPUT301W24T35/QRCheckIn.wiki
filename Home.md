@@ -25,6 +25,7 @@ Welcome to the QRCheckIn App wiki!
 * [Meeting 3](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Meeting-3)
 * [Meeting 4 & 5](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Meeting-4-&-5)
 * [Meeting 6](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Meeting-6)
+* [Meeting 7](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Meeting-7)
 
 ## Project Milestones:
 
