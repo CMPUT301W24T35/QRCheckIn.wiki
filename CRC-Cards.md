@@ -29,6 +29,8 @@
 |Upload profile photo|EventDBCollection|
 |Keeps profile details(name,etc)|Organizer|
 |Receive notification| |
+|Sign up event|
+|View the events|
 
 
 ### AttendeeDBCollection
@@ -52,6 +54,8 @@
 |Send notifications to the attendees|
 |Upload event poster|
 |Share QR code image to other applications|
+|See the signed up list|
+|Limit the number of attendees for the event|
 
 
 ### OrganiserDBCollection
