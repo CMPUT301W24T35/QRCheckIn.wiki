@@ -16,6 +16,8 @@ Risk level is from low to high and story points is from a scale 1 to 5 with 1 be
 |US 01.07.01|As an organizer, I want to create a new event and generate a unique promotion QR code that links to the event description and event poster in the app.|high|4|
 |US 01.08.01|As an organizer, I want to see on a map where users are checking in from.|high|3|
 |US 01.09.01 |As an organizer, I want to see how many times an attendee has checked into an event.|low|2|
+|US 01.10.01|As an organizer, I want to see who is signed up to attend my event.|low|1|
+|US 01.11.01|As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.|low|2|
 |US 02.01.01|As an attendee, I want to quickly check into an event by scanning the provided QR code.|medium|3|
 |US 02.02.01|As an attendee, I want to upload a profile picture for a more personalized experience.|low|2|
 |US 02.02.02|As an attendee, I want to remove profile pictures if need be.|low|1|
@@ -24,6 +26,9 @@ Risk level is from low to high and story points is from a scale 1 to 5 with 1 be
 |US 02.04.01|As an attendee, I want to view event details and announcements within the app.|low|2|
 |US 02.05.01|As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet.|low|3|
 |US 02.06.01|As an attendee, I do not want to login to the app. No username, no password.|low|2|
+|US 02.07.01|As an attendee, I want to sign up to attend an event from the event details (as in I promise to go).|medium|3|
+|US 02.08.01|As an attendee, I want to browse event posters/event details of other events.|medium|3|
+|US 02.09.01|As an attendee, I want to know what events I signed up for currently and in and in the future.|medium|3|
 |US 03.02.01|As a user, I want the option to enable or disable geolocation tracking for event verification.|low|4|
 |US 04.01.01|As an administrator, I want to be able to remove events.|high|1|
 |US 04.02.01|As an administrator, I want to be able to remove profiles.|high|1|
