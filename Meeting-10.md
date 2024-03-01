@@ -32,14 +32,16 @@
     - Ayan - start integrating database read and writes for new event creation
 
 @Stuart merge Event class and CreateEventActivity
+
 @Vincent link QRGenerator and CreateEventActivity inc pass bundle of data
+
 @Ann Input error checking (see points below)
  
 - check date is compatible with Firebase
 - already has check if editText field are not empty (don't implement)
 - all this error checking needs to happen when user hits "Continue" button
 
-----
+OTHER
 - start unit testing
 - make workflow files for unit testing
 - Everyone - move your story being worked on to "in progress" on project board
