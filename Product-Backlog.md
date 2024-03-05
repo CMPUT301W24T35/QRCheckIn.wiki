@@ -2,7 +2,7 @@ This page stores the information about user stories, risk levels and story point
 the project board.([Project Board](https://github.com/orgs/CMPUT301W24T35/projects/2/views/1?layout=board))
 
 
-Risk level is from low to high and story points is from a scale 1 to 5 with 1 being less time-consuming and 5 being most time-consuming. We will keep updating this page as we are working on the project.
+Risk level is from low to high and story points is from a scale 1 to 5 with 1 taking approximately 2 hours and 5 taking approximately 10 hours and every increase in scale indicates increase in the time consumption by 2 hours. We will keep updating this page as we are working on the project.
 
 | User Story Code |     User Story Description       |     Risk Level     |  Story Points |
 | --------------- | -------------------------------- | ------------------ | ------------- |
