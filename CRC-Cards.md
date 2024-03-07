@@ -109,6 +109,24 @@
 |-----|-----|
 |Connects to fire-store database|Fire-store database|
 
+# Announcement
+### AddAnnouncementFragment
+|Responsibilities|Collaborators|
+|-----|-----|
+|Display a dialog to allow the user to add an announcement|AddAnnouncementDialogListener|
+|Communicate with the hosting Activity to add the announcement|Announcement|
+|Create an AlertDialog to display the add announcement dialog|
+
+### AddAnnouncementDialogListener
+|Responsibilities|Collaborators|
+|-----|-----|
+|Define a method for adding an announcement in the add announcement dialog|AddAnnouncementFragment|
+
+### Announcement
+|Responsibilities|Collaborators|
+|-----|-----|
+|Maintain the text content of the announcement|AddAnnouncementFragment|
+
 
 
 
