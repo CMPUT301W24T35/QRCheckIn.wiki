@@ -53,8 +53,8 @@
 ### AttendeeAdapter
 |Responsibilities|Collaborators|
 |-----|-----|
-|Display a list of attendees in a ListView or Spinner|
-|Inflate the layout for each attendee item|
+|Display a list of attendees in a ListView or Spinner|Attendee|
+|Inflate the layout for each attendee item|AttendeeDBCollection|
 |Populate each item with the corresponding attendee's username|
 
 
