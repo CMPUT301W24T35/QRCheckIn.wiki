@@ -21,7 +21,6 @@
 ### Event
 |Responsibilities|Collaborators|
 |-----|-----|
-|Represent an event in the application|EventActivity|
 |Store information about the event such as name, description, start time, end time, location, attendee capacity, organizer ID, signed-up attendees, and checked-in attendees|EventDBCollection|
 |Keeps Event name|Admin|
 |Keeps Event QR code|QRCodeGenerator|
