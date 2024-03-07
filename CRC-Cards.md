@@ -182,6 +182,18 @@ Convert a Base64-encoded string back to a Bitmap image.
 |Provide access to the announcement text|AnnouncementsAdapter|
 |Allow modification of the announcement text|
 
+# HomePage
+
+### HomepageActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Respond to user actions on the homepage, such as button clicks and list item selections|
+|Launch other activities to perform corresponding actions.
+|Initialize the homepage view elements, such as buttons, images, etc.
+|Load and display a list of events.
+|Handle events when items in the event list are clicked.
+
+
 
 
 
