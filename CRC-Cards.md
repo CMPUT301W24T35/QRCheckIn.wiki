@@ -166,7 +166,7 @@ Convert a Base64-encoded string back to a Bitmap image.
 ### EditProfileFragment
 |Responsibilities|Collaborators|
 |-----|-----|
-|Display a fragment for editing user profile information|
+|Display a fragment for editing user profile information|profile|
 |Inflate the layout for the edit profile fragment|
 |Handle creation of the fragment and initialization of parameters|
 |Provide a factory method for creating instances of the fragment|
@@ -185,14 +185,14 @@ Convert a Base64-encoded string back to a Bitmap image.
 ### Profile
 |Responsibilities|Collaborators|
 |-----|-----|
-|Store and manage user profile information, such as user name, phone number, email, and homepage|
-|Provide methods to retrieve and modify user profile data|
+|Store and manage user profile information, such as user name, phone number, email, and homepage|EditProfileFragment|
+|Provide methods to retrieve and modify user profile data|CreateProfileActivity|
 |Provide functionality to set and get the unique user ID for Firebase reference|
 
 ### ProfileActivity
 |Responsibilities|Collaborators|
 |-----|-----|
-|Display the user's profile information, such as name, email, and phone number|
+|Display the user's profile information, such as name, email, and phone number|profile|
 |Provide functionality for the user to edit their profile|
 |Provide navigation back to the homepage|
 
@@ -221,8 +221,8 @@ Convert a Base64-encoded string back to a Bitmap image.
 ### Announcement
 |Responsibilities|Collaborators|
 |-----|-----|
-|Maintain the text content of an announcement|
-|Provide access to the announcement text|
+|Maintain the text content of an announcement|AddAnnouncementFragment|
+|Provide access to the announcement text|AnnouncementsAdapter|
 |Allow modification of the announcement text|
 
 # HomePage
