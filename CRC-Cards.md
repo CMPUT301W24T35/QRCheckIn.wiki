@@ -101,6 +101,15 @@
 |Can browse images|
 
 # Functionalities
+
+### Helpers
+|Responsibilities|Collaborators|
+|-----|-----|
+|Create Document ID|Fire-store database|
+|Convert Bitmap to Base64|
+|Convert Base64 to Bitmap|
+
+Convert a Base64-encoded string back to a Bitmap image.
 ### QRCodeGenerator
 |Responsibilities|Collaborators|
 |-----|-----|
