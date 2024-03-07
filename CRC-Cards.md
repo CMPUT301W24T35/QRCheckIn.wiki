@@ -41,6 +41,13 @@
 |Gets attendee details from the Firebase|Admin|
 |Edit/Delete attendee details from Firebase|Organizer|
 
+### AttendeeAdapter
+|Responsibilities|Collaborators|
+|-----|-----|
+|Display a list of attendees in a ListView or Spinner|
+|Inflate the layout for each attendee item|
+|Populate each item with the corresponding attendee's username|
+
 
 
 # ORGANIZERS
