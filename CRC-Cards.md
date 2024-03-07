@@ -141,17 +141,6 @@ Convert a Base64-encoded string back to a Bitmap image.
 |-----|-----|
 |Extend the functionality of the `CaptureActivity` class|CaptureActivity|
 
-### CreateProfileActivity
-|Responsibilities|Collaborators|
-|-----|-----|
-|Manage the creation of user profiles in the application|DBConnector|
-|Collect user input for profile details such as name, email, phone number, and homepage URL|Fire-store database|
-|Display UI elements for entering profile information, including EditText fields and Buttons|
-|Handle user interactions such as selecting a profile image and confirming profile creation|
-|Validate user input to ensure it meets required criteria, such as email and phone number formats|
-|Communicate with the Firebase Firestore database to store user profile data|
-|Generate a default profile image based on the user's initials if no image is provided|
-
 ### EditProfileFragment
 |Responsibilities|Collaborators|
 |-----|-----|
@@ -159,6 +148,32 @@ Convert a Base64-encoded string back to a Bitmap image.
 |Inflate the layout for the edit profile fragment|
 |Handle creation of the fragment and initialization of parameters|
 |Provide a factory method for creating instances of the fragment|
+
+# Profile
+### CreateProfileActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Manage the creation of user profiles in the application|DBConnector|
+|Collect user input for profile details such as name, email, phone number, and homepage URL|Fire-store database|
+|Display UI elements for entering profile information, including EditText fields and Buttons|Profile|
+|Handle user interactions such as selecting a profile image and confirming profile creation|
+|Validate user input to ensure it meets required criteria, such as email and phone number formats|
+|Communicate with the Firebase Firestore database to store user profile data|
+|Generate a default profile image based on the user's initials if no image is provided|
+
+### Profile
+|Responsibilities|Collaborators|
+|-----|-----|
+|Store and manage user profile information, such as user name, phone number, email, and homepage|
+|Provide methods to retrieve and modify user profile data|
+|Provide functionality to set and get the unique user ID for Firebase reference|
+
+### ProfileActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Display the user's profile information, such as name, email, and phone number|
+|Provide functionality for the user to edit their profile|
+|Provide navigation back to the homepage|
 
 # Announcement
 ### AddAnnouncementFragment
@@ -197,7 +212,7 @@ Convert a Base64-encoded string back to a Bitmap image.
 |Responsibilities|Collaborators|
 |-----|-----|
 |Respond to user actions on the organizer's homepage, such as button clicks|profile|
-|Launch other activities to perform corresponding actions|
+|Launch other activities to perform corresponding actions|CreateEventActivity|
 |Initialize the organizer's homepage view elements, such as buttons and images|
 |Provide functionality for the organizer to create events|
 |Provide functionality for the organizer to navigate back to the main homepage|
