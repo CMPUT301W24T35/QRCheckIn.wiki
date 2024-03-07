@@ -193,6 +193,15 @@ Convert a Base64-encoded string back to a Bitmap image.
 |Load and display a list of events|
 |Handle events when items in the event list are clicked|
 
+### HomepageOrganizer
+|Responsibilities|Collaborators|
+|-----|-----|
+|Respond to user actions on the organizer's homepage, such as button clicks|profile|
+|Launch other activities to perform corresponding actions|
+|Initialize the organizer's homepage view elements, such as buttons and images|
+|Provide functionality for the organizer to create events|
+|Provide functionality for the organizer to navigate back to the main homepage|
+
 
 
 
