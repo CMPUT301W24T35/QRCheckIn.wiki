@@ -116,6 +116,11 @@
 |-----|-----|
 |Connects to fire-store database|Fire-store database|
 
+### CaptureAct
+|Responsibilities|Collaborators|
+|-----|-----|
+|Extend the functionality of the `CaptureActivity` class|CaptureActivity|
+
 # Announcement
 ### AddAnnouncementFragment
 |Responsibilities|Collaborators|
