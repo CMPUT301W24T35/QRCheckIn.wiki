@@ -33,6 +33,17 @@
 |Provide methods to sign up attendees for the event, check if the event has reached capacity, and manage attendee lists|
 |Store and retrieve information about the event's check-in status|
 
+### ViewEventActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Display event details such as description, start time, end time, location, poster image, etc|Fire-store database|
+|Provide functionality for editing the event details|Announcement|
+|Provide functionality for viewing the event location on a map|AnnouncementsAdapter|
+|Allow adding announcements to the event|Attendee|
+|Display a list of announcements related to the event|AttendeeAdapter|
+|Provide functionality for sharing the event QR code|
+|Display a list of attendees for the event|
+|Determine if the current user is an attendee of the event|
 
 # ATTENDEE
 ### Attendees
@@ -44,7 +55,6 @@
 |Receive notification| |
 |Sign up event|
 |View the events|
-
 
 ### AttendeeDBCollection
 |Responsibilities|Collaborators|
@@ -58,7 +68,7 @@
 |Responsibilities|Collaborators|
 |-----|-----|
 |Display a list of attendees in a ListView or Spinner|Attendee|
-|Inflate the layout for each attendee item|AttendeeDBCollection|
+|Inflate the layout for each attendee item|
 |Populate each item with the corresponding attendee's username|
 
 # ORGANIZERS
@@ -109,19 +119,19 @@ Convert a Base64-encoded string back to a Bitmap image.
 ### QRCodeGenerator
 |Responsibilities|Collaborators|
 |-----|-----|
-|Create the QR codes|Event
-|Link to the events|Organizer
+|Create the QR codes|Event|
+|Link to the events|Organizer|
 |Make digital device readable|
 
 ### ImageController
 |Responsibilities|Collaborators|
 |-----|-----|
-|Store images |Fire-store database
-|Upload images|Camera
-|Delete images
-|Modify images
-|Access phone camera
-|Access phone photos
+|Store images |Fire-store database|
+|Upload images|Camera|
+|Delete images|
+|Modify images|
+|Access phone camera|
+|Access phone photos|
 
 ### Geolocation
 |Responsibilities|Collaborators|
@@ -141,6 +151,18 @@ Convert a Base64-encoded string back to a Bitmap image.
 |-----|-----|
 |Extend the functionality of the `CaptureActivity` class|CaptureActivity|
 
+### QRScannerActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Scan QR codes using the device's camera|camera|
+|Display a prompt for the user to enable flash when scanning|
+|Enable beeping sound when a QR code is successfully scanned|
+|Lock the orientation of the screen during scanning|
+|Launch the camera activity for scanning QR code|
+|Retrieve the scanned QR code content and display it in an alert dialog|
+|Provide functionality to navigate to another activity with the scanned QR code content|
+
+# Profile
 ### EditProfileFragment
 |Responsibilities|Collaborators|
 |-----|-----|
@@ -149,7 +171,6 @@ Convert a Base64-encoded string back to a Bitmap image.
 |Handle creation of the fragment and initialization of parameters|
 |Provide a factory method for creating instances of the fragment|
 
-# Profile
 ### CreateProfileActivity
 |Responsibilities|Collaborators|
 |-----|-----|
@@ -175,26 +196,33 @@ Convert a Base64-encoded string back to a Bitmap image.
 |Provide functionality for the user to edit their profile|
 |Provide navigation back to the homepage|
 
+### ViewProfileActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Display the user's profile information, such as name, email, phone number, etc|Profile|
+|Provide functionality for viewing and managing the user's profile details|
+
+
 # Announcement
 ### AddAnnouncementFragment
 |Responsibilities|Collaborators|
 |-----|-----|
-|Display a dialog to allow the user to add an announcement|AnnouncementsAdapter|
-|Communicate with the hosting Activity to add the announcement|Announcement|
+|Display a dialog to allow the user to add an announcement|Announcements|
+|Communicate with the hosting Activity to add the announcement|
 |Create an AlertDialog to display the add announcement dialog|
 
 ### AnnouncementsAdapter
 |Responsibilities|Collaborators|
 |-----|-----|
 |Display a list of announcements in a ListView or Spinner|Announcement|
-|Inflate the layout for each announcement item|AddAnnouncementFragment|
+|Inflate the layout for each announcement item|
 |Populate each item with the corresponding announcement text|
 
 ### Announcement
 |Responsibilities|Collaborators|
 |-----|-----|
-|Maintain the text content of an announcement|AddAnnouncementFragment|
-|Provide access to the announcement text|AnnouncementsAdapter|
+|Maintain the text content of an announcement|
+|Provide access to the announcement text|
 |Allow modification of the announcement text|
 
 # HomePage
