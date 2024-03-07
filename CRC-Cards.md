@@ -113,19 +113,23 @@
 ### AddAnnouncementFragment
 |Responsibilities|Collaborators|
 |-----|-----|
-|Display a dialog to allow the user to add an announcement|AddAnnouncementDialogListener|
+|Display a dialog to allow the user to add an announcement|AnnouncementsAdapter|
 |Communicate with the hosting Activity to add the announcement|Announcement|
 |Create an AlertDialog to display the add announcement dialog|
 
-### AddAnnouncementDialogListener
+### AnnouncementsAdapter
 |Responsibilities|Collaborators|
 |-----|-----|
-|Define a method for adding an announcement in the add announcement dialog|AddAnnouncementFragment|
+|Display a list of announcements in a ListView or Spinner|Announcement|
+|Inflate the layout for each announcement item|AddAnnouncementFragment|
+|Populate each item with the corresponding announcement text|
 
 ### Announcement
 |Responsibilities|Collaborators|
 |-----|-----|
-|Maintain the text content of the announcement|AddAnnouncementFragment|
+|Maintain the text content of an announcement|AddAnnouncementFragment|
+|Provide access to the announcement text|AnnouncementsAdapter|
+|Allow modification of the announcement text|
 
 
 
