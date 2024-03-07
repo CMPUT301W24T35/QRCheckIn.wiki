@@ -57,8 +57,6 @@
 |Inflate the layout for each attendee item|AttendeeDBCollection|
 |Populate each item with the corresponding attendee's username|
 
-
-
 # ORGANIZERS
 ### ORGANIZERS
 |Responsibilities|Collaborators|
@@ -141,7 +139,13 @@
 |Communicate with the Firebase Firestore database to store user profile data|
 |Generate a default profile image based on the user's initials if no image is provided|
 
-Collaborators:
+### EditProfileFragment
+|Responsibilities|Collaborators|
+|-----|-----|
+|Display a fragment for editing user profile information|
+|Inflate the layout for the edit profile fragment|
+|Handle creation of the fragment and initialization of parameters|
+|Provide a factory method for creating instances of the fragment|
 
 # Announcement
 ### AddAnnouncementFragment
