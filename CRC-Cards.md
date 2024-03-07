@@ -187,11 +187,11 @@ Convert a Base64-encoded string back to a Bitmap image.
 ### HomepageActivity
 |Responsibilities|Collaborators|
 |-----|-----|
-|Respond to user actions on the homepage, such as button clicks and list item selections|
-|Launch other activities to perform corresponding actions.
-|Initialize the homepage view elements, such as buttons, images, etc.
-|Load and display a list of events.
-|Handle events when items in the event list are clicked.
+|Respond to user actions on the homepage, such as button clicks and list item selections|Event|
+|Launch other activities to perform corresponding actions|EventDBCollection|
+|Initialize the homepage view elements, such as buttons, images, etc|
+|Load and display a list of events|
+|Handle events when items in the event list are clicked|
 
 
 
