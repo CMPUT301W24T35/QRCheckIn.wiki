@@ -29,6 +29,14 @@
 |Validate user input to ensure it meets required criteria|
 |Communicate with the Firebase Firestore database to store event data|
 
+### Event
+|Responsibilities|Collaborators|
+|-----|-----|
+|Represent an event in the application|EventActivity|
+|Store information about the event such as name, description, start time, end time, location, attendee capacity, organizer ID, signed-up attendees, and checked-in attendees|EventDBCollection|
+|Provide methods to sign up attendees for the event, check if the event has reached capacity, and manage attendee lists|
+|Store and retrieve information about the event's check-in status|
+
 
 # ATTENDEE
 ### Attendees
