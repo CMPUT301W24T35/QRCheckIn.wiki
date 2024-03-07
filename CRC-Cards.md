@@ -19,6 +19,15 @@
 |Gets event details from the Firebase|Admin|
 |Edit/Delete event details from the Firebase|Organizer|
 
+### CreateEventActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Manage the creation of new events in the application|DBConnector|
+|Collect user input for event details such as name, description, start time, end time, and location|Fire-store database|
+|Display UI elements for entering event information, including EditText fields and Buttons|
+|Handle user interactions such as selecting an image for the event poster and generating QR codes|
+|Validate user input to ensure it meets required criteria|
+|Communicate with the Firebase Firestore database to store event data|
 
 
 # ATTENDEE
