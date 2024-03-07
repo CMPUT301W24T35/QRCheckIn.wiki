@@ -130,6 +130,19 @@
 |-----|-----|
 |Extend the functionality of the `CaptureActivity` class|CaptureActivity|
 
+### CreateProfileActivity
+|Responsibilities|Collaborators|
+|-----|-----|
+|Manage the creation of user profiles in the application|DBConnector|
+|Collect user input for profile details such as name, email, phone number, and homepage URL|Fire-store database|
+|Display UI elements for entering profile information, including EditText fields and Buttons|
+|Handle user interactions such as selecting a profile image and confirming profile creation|
+|Validate user input to ensure it meets required criteria, such as email and phone number formats|
+|Communicate with the Firebase Firestore database to store user profile data|
+|Generate a default profile image based on the user's initials if no image is provided|
+
+Collaborators:
+
 # Announcement
 ### AddAnnouncementFragment
 |Responsibilities|Collaborators|
