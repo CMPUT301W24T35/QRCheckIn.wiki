@@ -1,4 +1,4 @@
-# Part2: UI Mockup
+# Part 2: UI Mockup
 
 * These are the UI Mockups, which we plan to follow for our final app.
 * Subject to change.
