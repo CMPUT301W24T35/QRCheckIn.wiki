@@ -48,6 +48,7 @@ Welcome to the QRCheckIn App wiki!
     * [CRC Cards](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/CRC-Cards)
     * [Storyboard](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Storyboard)
     * [UI Mockup](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/UI-Mockup)
+    * [UML](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/UML)
          
 
 
