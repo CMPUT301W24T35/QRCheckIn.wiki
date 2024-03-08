@@ -50,6 +50,8 @@ Welcome to the QRCheckIn App wiki!
     * [UI Mockup](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/UI-Mockup)
     * [UML](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/UML)
          
+* Part 3:
+    * [JavaDocs](https://github.com/CMPUT301W24T35/QRCheckIn/tree/main/JavaDocs)
 
 
 
