@@ -154,7 +154,7 @@ Convert a Base64-encoded string back to a Bitmap image.
 ### QRScannerActivity
 |Responsibilities|Collaborators|
 |-----|-----|
-|Scan QR codes using the device's camera|camera|
+|Scan QR codes using the device's camera|Camera|
 |Display a prompt for the user to enable flash when scanning|
 |Enable beeping sound when a QR code is successfully scanned|
 |Lock the orientation of the screen during scanning|
@@ -166,7 +166,7 @@ Convert a Base64-encoded string back to a Bitmap image.
 ### EditProfileFragment
 |Responsibilities|Collaborators|
 |-----|-----|
-|Display a fragment for editing user profile information|profile|
+|Display a fragment for editing user profile information|Profile|
 |Inflate the layout for the edit profile fragment|
 |Handle creation of the fragment and initialization of parameters|
 |Provide a factory method for creating instances of the fragment|
