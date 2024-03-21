@@ -20,7 +20,7 @@
 #### Main discussion:
 - Assign all user stories to people
 - The main focus right now is to code and finish the project
-#### Task:
+#### Tasks worked on:
 - Stuart: Implemented the QR promo code. Debug the connection bug from createEventActivity to QRGenerator. UI tests.
 - Armaan: Worked on the GeoLocation feature for the app.
 - Vincent: Implemented the count for counting number of checkIn for each attendee of each event on firebase.
