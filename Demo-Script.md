@@ -1,6 +1,10 @@
 # Pre-work 
 - Add events
 - Add 5 milestone
+- Enable Notifications
+- Set the user as admin
+- Vincent bring charger
+- Record video + put on at least 2 laptops
 
 
 # Ayan
