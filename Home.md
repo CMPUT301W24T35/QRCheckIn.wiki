@@ -57,7 +57,6 @@ Welcome to the QRCheckIn App wiki!
 * Part 3:
     * [JavaDocs](https://github.com/CMPUT301W24T35/QRCheckIn/tree/main/JavaDocs)
     * [UML](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/UML)
-    * [Demo Script](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Demo-Script)
 
 * Part 4: 
     * [JavaDocs](https://github.com/CMPUT301W24T35/QRCheckIn/tree/main/app/Javadocs)
@@ -65,6 +64,8 @@ Welcome to the QRCheckIn App wiki!
     * [Product Backlog - Project Board](https://github.com/orgs/CMPUT301W24T35/projects/2/views/1?layout=board)
     * [Storyboard](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Storyboard)
     * [UI Mockup](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/UI-Mockup)
+    * [Demo Script](https://github.com/CMPUT301W24T35/QRCheckIn/wiki/Demo-Script)
+
 
 
 
