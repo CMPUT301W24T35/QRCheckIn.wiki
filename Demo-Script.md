@@ -16,7 +16,7 @@
 - Navigate to "Signed up events"
 
 
-# Stuart
+# Vincent
 ## Checkin
 - Click on "Checkin"
 - QR Code ready for Checkin
@@ -24,11 +24,14 @@
 - Scan promo code
 - View event details / poster
 
-# Armaan
+# Stuart
 ## Organized Events
-- Click on an event
+- Click on Create Event
+- Click directly on an event
 - Share QR code
-- Add an announcement
+
+# Armaan
+- Show an announcement
 - Show Checked in Attendees (show attendees checked in multiple times)
 
 # Humbledeep
